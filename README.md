@@ -61,5 +61,3 @@ The cleaning script generates six visualizations covering:
 
 ---
 
-report.pdf
-└── figures/
