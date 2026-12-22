@@ -44,7 +44,6 @@ The cleaning script generates six visualizations covering:
 5. Top **causes of accidents**
 6. **Accident severity** grouped by road surface and lighting conditions
 
-*(Add your exported PNG images to a `figures/` folder and link them here, e.g., `![Accidents by Hour](figures/accidents_by_hour.png)`.)*
 
 ---
 
