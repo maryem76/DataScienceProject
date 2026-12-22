@@ -8,7 +8,7 @@ An end-to-end data science pipeline that cleans, explores, and models the Road T
 ## Project Overview
 
 This project is split into two main stages:
-1. **Data Cleaning, Feature Engineering & EDA (`clean_and_eda.py`)** — Handles missing values, fixes corrupted text entries, creates new features, generates exploratory visualizations, and exports a cleaned dataset.
+1. **Data Cleaning, Feature Engineering & EDA (`clean_and_eda.ipynb`)** — Handles missing values, fixes corrupted text entries, creates new features, generates exploratory visualizations, and exports a cleaned dataset.
 2. **Modeling & Interactive Prediction (`train_knn.py`)** — Preprocesses features with a scikit-learn `Pipeline`, balances the training set using **random oversampling**, trains a KNN classifier (`n_neighbors=3`), evaluates performance, and provides an interactive CLI predictor for new accident scenarios.
 3. PowerBI Link:https://drive.google.com/drive/folders/17UPjLXKyA54RFX_PRQH2TZFFHW2dDHZH?usp=sharing
 
